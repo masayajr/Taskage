@@ -3,6 +3,17 @@ import { useState } from 'react';
 import RegisterPage from './components/RegisterPage';
 import LoginPage from './components/LoginPage'; 
 
+export type Task ={
+  id: string;
+  title: string;
+  description: string; 
+  category: 'Work' | 'School' | 'Personal';
+  priority: 'Low' | 'Medium' | 'High'; 
+  dueDate: string;
+  completed: boolean; 
+  createdAt: string;
+}
+
 export type User = { 
   id: string;
   name: string;
