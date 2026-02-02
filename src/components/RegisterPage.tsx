@@ -3,7 +3,7 @@ import { User, Mail, Lock, CheckCircle2 } from "lucide-react";
 import LoginPage from "./LoginPage"; 
 
 type RegisterPageProps = {
-    onRegister: (email: string, password: string, confirmPassword: string) => void; 
+    onRegister: (name: string, email: string, password: string, confirmPassword: string) => void; 
     onSwitchToLogin: () => void; 
     darkMode: boolean; 
 };
@@ -20,7 +20,7 @@ function RegisterPage({ onRegister, onSwitchToLogin, darkMode }: RegisterPagePro
             alert("Password do not match!") 
             return; 
         }
-        onRegister(email, password, confirmPassword); 
+        onRegister(name, email, password, confirmPassword); 
     }; 
 
     return (
