@@ -2,12 +2,19 @@ import './App.css'
 import { useState } from 'react';
 import RegisterPage from './components/RegisterPage';
 import LoginPage from './components/LoginPage'; 
+
+export type User = { 
+  id: string;
+  name: string;
+  email: string;
+};
+
 function App() {
-  const [currentPage, setCurrentPage] = useState<'login' | 'register'>('login');
+  const [currentPage, setCurrentPage] = useState<'register' | 'login' | 'dashboard' | 'tasks' | 'settings'>('register');
   const [darkMode, setDarkMode] = useState(false);
   const [user, setUser] = useState(null);
 
-  const handleRegister = (email: string, password: string, confirmPassword: string) => {
+  const handleRegister = (name: string, email: string, password: string, confirmPassword: string) => {
     // Handle registration logic
   };
 
